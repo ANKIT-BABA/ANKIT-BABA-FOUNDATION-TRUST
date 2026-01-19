@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANKIT BABA TRUST FOUNDATION</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        /* Color Scheme: Empirical Purple, Beige, and Yellow */
+        :root {
+            --purple: #5D3FD3;      /* Empirical Purple */
+            --beige: #F5F5DC;       /* Beige Background */
+            --yellow: #FFD700;      /* Highlight Yellow */
+            --dark-purple: #3e2a8c;
+            --text-color: #333;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+        
+        body { background-color: var(--beige); color: var(--text-color); line-height: 1.6; }
+
+        /* Navigation */
+        nav { background: var(--purple); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; color: white; position: sticky; top: 0; z-index: 1000; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .logo { font-size: 1.4rem; font-weight: bold; letter-spacing: 1px; }
+        .nav-links a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(93, 63, 211, 0.8), rgba(93, 63, 211, 0.8)), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1350&q=80'); 
+                height: 70vh; background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; color: white; padding: 20px; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; border-bottom: 4px solid var(--yellow); padding-bottom: 10px; }
+        .tagline { font-size: 1.5rem; font-style: italic; color: var(--yellow); }
+
+        /* Goal Section */
+        .goals { padding: 60px 10%; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .goal-card { background: white; padding: 30px; border-radius: 15px; text-align: center; transition: 0.3s; border: 1px solid #ddd; }
+        .goal-card:hover { transform: translateY(-10px); border-color: var(--purple); }
+        .goal-card i { font-size: 2.5rem; color: var(--purple); margin-bottom: 15px; }
+        .goal-card h3 { color: var(--dark-purple); margin-bottom: 10px; }
+
+        /* Upload Section (Placeholder for functionality) */
+        .upload-work { background: #fff; padding: 50px 10%; text-align: center; margin: 40px 0; border-top: 5px solid var(--yellow); }
+        .upload-box { border: 2px dashed var(--purple); padding: 40px; border-radius: 10px; background: var(--beige); cursor: pointer; }
+
+        /* Donation Section */
+        .donate-section { background: var(--purple); color: white; padding: 60px 10%; text-align: center; }
+        .btn-donate { background: var(--yellow); color: var(--dark-purple); padding: 15px 40px; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 1.2rem; display: inline-block; margin-top: 20px; transition: 0.3s; }
+        .btn-donate:hover { background: white; transform: scale(1.05); }
+
+        footer { text-align: center; padding: 30px; background: #222; color: #888; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ANKIT BABA TRUST</div>
+        <div class="nav-links">
+            <a href="#goals">Our Goals</a>
+            <a href="#upload">Our Work</a>
+            <a href="#donate">Donate</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>ANKIT BABA TRUST FOUNDATION</h1>
+        <p class="tagline">"Humans Living for Humanity"</p>
+    </header>
+
+    <section id="goals">
+        <div class="goal-card">
+            <i class="fas fa-child"></i>
+            <h3>Save Abandoned Children</h3>
+            <p>Providing a safe home and a family for every child left behind.</p>
+        </div>
+        <div class="goal-card">
+            <i class="fas fa-utensils"></i>
+            <h3>Feed the Hungry</h3>
+            <p>Running daily food drives to ensure no one goes to sleep on an empty stomach.</p>
+        </div>
+        <div class="goal-card">
+            <i class="fas fa-graduation-cap"></i>
+            <h3>Educate Underprivileged</h3>
+            <p>Breaking the cycle of poverty through quality education and skills.</p>
+        </div>
+        <div class="goal-card">
+            <i class="fas fa-heart"></i>
+            <h3>Help Needy People</h3>
+            <p>Immediate support for those in medical or financial crisis.</p>
+        </div>
+        <div class="goal-card">
+            <i class="fas fa-hands-holding-child"></i>
+            <h3>Old Age Care</h3>
+            <p>Serving our elders in old age homes with love, health, and dignity.</p>
+        </div>
+        <div class="goal-card">
+            <i class="fas fa-shield-heart"></i>
+            <h3>Safe & Healthy Society</h3>
+            <p>Creating awareness and infrastructure for a better tomorrow.</p>
+        </div>
+    </section>
+
+    <section id="upload" class="upload-work">
+        <h2 style="margin-bottom: 20px; color: var(--purple);">Our Work Gallery</h2>
+        <p style="margin-bottom: 20px;">Upload recent photos of your activities to show the world your impact.</p>
+        <div class="upload-box" onclick="document.getElementById('fileInput').click()">
+            <i class="fas fa-cloud-upload-alt" style="font-size: 3rem; color: var(--purple);"></i>
+            <p>Click here to select photos of your trust's work</p>
+            <input type="file" id="fileInput" style="display: none;" multiple onchange="alert('In a live website, these would now be uploaded to your server!')">
+        </div>
+    </section>
+
+    <section id="donate" class="donate-section">
+        <h2>Support Our Mission</h2>
+        <p>Your small contribution can save a life and create a future.</p>
+        <a href="mailto:contact@ankitbabatrust.org?subject=Donation Inquiry" class="btn-donate">ASK HOW TO DONATE</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ANKIT BABA TRUST FOUNDATION | Created for Humanity</p>
+    </footer>
+
+</body>
+</html>
